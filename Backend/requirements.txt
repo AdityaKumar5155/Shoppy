@@ -1,0 +1,5 @@
+Django==6.0
+ djangorestframework==3.16.1
+ mysqlclient==2.2.7
+ djangorestframework-simplejwt[blacklist]==5.5.1
+ django-cors-headers==4.9.0
